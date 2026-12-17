@@ -1,3 +1,6 @@
+I will post about my homelab journy here. The plan is to have a server people can reach, and try to defend against automated scripts and hacking atemts. 
+Main goal is to learn, then fail and then learn more. From learning VLAN to XXS and so on!
+
 ## Hardware
 Thinkcenter - SIEM<br>
 PN50 Proxmox - server<br>
@@ -5,7 +8,6 @@ Older Lenovo laptop runs ubuntu - controller<br>
 Mikrotok - ruter<br>
 Tp-link - switch<br>
 
-Main goal is to learn, then fail and then learn more. From learning VLAN to XXS and so on!
 ## The layout plan
 <img width="668" height="672" alt="image" src="https://github.com/user-attachments/assets/c7b5cccc-5cc9-465f-b523-4947bf4fb39e" />
 
